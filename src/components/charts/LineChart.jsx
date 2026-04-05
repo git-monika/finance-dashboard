@@ -58,7 +58,7 @@ export const LineChart = ({ data, title }) => {
             strokeWidth={2}
             dot={{ fill: '#ef4444', r: 5 }}
             activeDot={{ r: 7 }}
-            name="Expese"
+            name="Expense"
           />
         </RechartsLineChart>
       </ResponsiveContainer>

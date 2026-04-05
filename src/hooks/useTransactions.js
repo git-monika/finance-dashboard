@@ -1,7 +1,4 @@
-/**
- * useTransactions Hook
- * Custom hook for transaction management
- */
+
 import { useContext, useCallback } from 'react';
 import { AppContext } from '../context/AppContext';
 import { actionTypes } from '../context/reducer';
